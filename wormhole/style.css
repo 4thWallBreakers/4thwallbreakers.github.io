@@ -59,6 +59,7 @@ img { max-width: 100%; display: block; }
 }
 .btn:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); }
 .btn:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--ink); }
+.btn svg { width: 1.3em; height: 1.3em; fill: currentColor; flex-shrink: 0; }
 .btn--red { background: var(--red); color: var(--white); }
 .btn--cream { background: var(--cream); color: var(--ink); }
 .badge {
@@ -111,19 +112,6 @@ section { padding: clamp(4rem, 8vw, 6.5rem) clamp(1.1rem, 5vw, 2.6rem); }
   font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em;
   background: var(--red); color: var(--white); padding: 0.2rem 0.6rem; border-radius: 999px;
 }
-
-/* ---------- Job sheet ---------- */
-.jobs { background: var(--ink); color: var(--cream); text-align: center; }
-.jobs h2 { color: var(--yellow); font-size: clamp(1.8rem, 4vw, 2.5rem); }
-.jobs .lead { color: #b9cbcf; margin: 0.8rem auto 2rem; max-width: 600px; font-size: 1.08rem; }
-.jobs__list { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; max-width: 900px; margin: 0 auto; }
-.jobs__list li {
-  font-family: "Fredoka", sans-serif; font-weight: 600; font-size: 1.02rem;
-  background: var(--red); color: var(--white); padding: 0.45rem 1rem; border-radius: 999px;
-  border: 2px solid var(--cream);
-}
-.jobs__list li:nth-child(3n+2) { background: var(--yellow); color: var(--ink); }
-.jobs__list li:nth-child(3n) { background: var(--cream); color: var(--ink); }
 
 /* ---------- Screenshots ---------- */
 .shots-section { background: var(--yellow-pale); }
